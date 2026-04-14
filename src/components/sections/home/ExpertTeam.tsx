@@ -4,9 +4,9 @@ import { FaTelegramPlane, FaInstagram, FaFacebook } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 // Import your images - ensure paths match your folder
-import member1 from "../assests/diyor.png";
-import member2 from "../assests/hero-student.png"; 
-import member3 from "../assests/auth-illustration.png";
+import member1 from "../../../assests/diyor.png";
+import member2 from "../../../assests/hero-student.png";
+import member3 from "../../../assests/auth-illustration.png";
 
 const teamMembers = [
   {

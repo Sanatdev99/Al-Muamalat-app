@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import logo from '../assests/Logo.png'
+import logo from '../../assests/logo.png'
 
 
 const Navbar = () => {
@@ -10,10 +10,10 @@ const Navbar = () => {
   const navigate = useNavigate();
 
   const programs = [
-    "International educational programs",
-    "Specialized courses",
-    "Islamic Finance Literacy Course",
-    "Certification program"
+    { label: "International educational programs", path: "/programs" },
+    { label: "Specialized courses", path: "/programs" },
+    { label: "Islamic Finance Literacy Course", path: "/programs" },
+    { label: "Certification program", path: "/programs" },
   ];
 
   const languages = [
@@ -55,8 +55,8 @@ const Navbar = () => {
               <div className="absolute top-[70%] left-0 w-[280px] pt-6 z-50">
                 <div className="bg-white border border-gray-100 rounded-xl shadow-2xl py-2 animate-in fade-in slide-in-from-top-2">
                   {programs.map((item, index) => (
-                    <Link key={index} to="#" className="block px-6 py-3 text-sm text-gray-700 hover:bg-[#F0F9F7] hover:text-[#008B74] border-b last:border-0 border-gray-50 transition-colors">
-                      {item}
+                    <Link key={index} to={item.path} className="block px-6 py-3 text-sm text-gray-700 hover:bg-[#F0F9F7] hover:text-[#008B74] border-b last:border-0 border-gray-50 transition-colors">
+                      {item.label}
                     </Link>
                   ))}
                 </div>
@@ -135,7 +135,7 @@ const Navbar = () => {
           <div className="space-y-2">
              <p className="text-xs font-bold text-gray-400 uppercase tracking-wider">Programs</p>
              {programs.map((item, idx) => (
-               <Link key={idx} to="#" className="block pl-4 text-gray-700 text-sm py-2 border-l-2 border-gray-100 hover:border-[#008B74] hover:text-[#008B74] transition-all">{item}</Link>
+               <Link key={idx} to={item.path} className="block pl-4 text-gray-700 text-sm py-2 border-l-2 border-gray-100 hover:border-[#008B74] hover:text-[#008B74] transition-all">{item.label}</Link>
              ))}
           </div>
 

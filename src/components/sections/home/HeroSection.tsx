@@ -1,5 +1,5 @@
-import student from '../assests/hero-student.png';
-import student1 from "../assests/student-opinion1.png";
+import student from '../../../assests/hero-student.png';
+import student1 from "../../../assests/student-opinion1.png";
 
 const HeroSection = () => {
 	const sharedPadding = "px-6 md:px-10 lg:px-[130px]";
