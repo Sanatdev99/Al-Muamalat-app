@@ -2,23 +2,19 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
 import LoginPage from './pages/LoginPage';
-import SignUpPage from './components/SignForm'
+import SignUpPage from './pages/SignUpPage'; // Corrected path
 
 const App = () => {
   return (
     <BrowserRouter>
       <Routes>
-        {/* 1. Auth Sahifalari: Bu yerda Navbar ko'rinmaydi */}
+        {/* Auth Pages: No Navbar/Layout wrapper */}
         <Route path="/login" element={<LoginPage />} />
         <Route path="/signup" element={<SignUpPage />} />
 
-        {/* 2. Asosiy Sahifalar: Hammasi Layout ichida (Navbar bilan) */}
+        {/* Main Pages: Wrapped in Layout (includes Navbar) */}
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
-          
-          {/* Kelajakda qo'shiladigan sahifalar shu yerga tushadi: */}
-          {/* <Route path="/programs" element={<ProgramsPage />} /> */}
-          {/* <Route path="/contact" element={<ContactPage />} /> */}
         </Route>
       </Routes>
     </BrowserRouter>

@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+@theme {
+  /* Define Keyframes */
+  @keyframes scroll-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-33.33%); }
+  }
+  
+  @keyframes scroll-right {
+    from { transform: translateX(-33.33%); }
+    to { transform: translateX(0); }
+  }
+
+  /* Define Animation Utilities */
+  --animate-scroll-left: scroll-left 30s linear infinite;
+  --animate-scroll-right: scroll-right 30s linear infinite;
+}
